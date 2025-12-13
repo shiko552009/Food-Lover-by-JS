@@ -43,6 +43,11 @@ nav ul {
   list-style-type: none;
   display: flex;
   gap: 25px;
+  /* border: 2px solid #555;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 15px #555;
+  padding: 5px 0; */
 }
 nav ul li a {
   font-size: 16px;
@@ -59,7 +64,10 @@ nav ul li a:hover {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  text-align: center;
   gap: 30px;
+  margin: auto;
+  width: 95%;
   height: 84vh;
 }
 .main-content h1 {
